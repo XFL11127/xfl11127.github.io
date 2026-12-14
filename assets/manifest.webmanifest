@@ -1,0 +1,19 @@
+{
+  "name": "AI学职同伴 · 稳定公网版",
+  "short_name": "学职同伴",
+  "description": "面向双非学生的 AI 学职陪伴工具",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbf7f0",
+  "theme_color": "#e0592e",
+  "icons": [
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
